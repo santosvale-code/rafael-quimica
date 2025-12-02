@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Química Fácil</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Química Fácil</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#tabela">Tabela Periódica</a>
+            <a href="#experimentos">Experimentos</a>
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre o Site</h2>
+        <p>
+            Bem-vindo ao Química Fácil! Aqui você encontra conteúdos simples e diretos
+            sobre conceitos importantes da química, além de curiosidades e experiências
+            seguras para fazer na escola.
+        </p>
+    </section>
+
+    <section id="tabela">
+        <h2>Tabela Periódica Interativa</h2>
+        <input type="text" id="search" placeholder="Buscar elemento..." onkeyup="buscarElemento()" />
+
+        <ul id="lista-elementos">
+            <li>H - Hidrogênio</li>
+            <li>He - Hélio</li>
+            <li>Li - Lítio</li>
+            <li>C - Carbono</li>
+            <li>O - Oxigênio</li>
+            <li>Na - Sódio</li>
+            <li>Cl - Cloro</li>
+        </ul>
+    </section>
+
+    <section id="experimentos">
+        <h2>Experimentos Simples</h2>
+        <div class="card">
+            <h3>Vulcão de Bicarbonato</h3>
+            <p>Misture vinagre com bicarbonato de sódio para criar uma reação efervescente!</p>
+        </div>
+
+        <div class="card">
+            <h3>Indicador de repolho roxo</h3>
+            <p>Use repolho roxo para criar um indicador natural de pH.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Química Fácil • Criado para GitHub</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
